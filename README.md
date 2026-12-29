@@ -21,5 +21,9 @@ Includes:
 * `SimpleByteBuffer` - A container for a data array, offset, and length, with methods for adjusting the offset and length. The call must manually handle the data.
 * `FrequencyMap` - for tracking and incrementing/decrementing occurrences of distinct key values
 * `PropertyMap` - for easily loading and saving Java '.properties' files and automatically parsing boolean, int, float, hexadecimal int, String, Color, File, and Path properties.
+* Unique ID generators - track a group of unique IDs and generating new ones.
+   * `UniqueIdGenerator` - a unique integer generator that allows unused integers to be returned and reused
+   * `UniqueIdArray` - collection of unique integers with constant time lookups
+   * `UniqueIdMap` - associates a unique set of integers to values 
 
-Take a look at the unit tests in `twg2.collections.util.tests` package for examples of how the APIs can be used.
+Take a look at the `twg2.collections.test` package for examples of how the API works.

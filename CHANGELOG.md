@@ -4,7 +4,13 @@ This project does its best to adhere to [Semantic Versioning](http://semver.org/
 
 
 --------
-### [0.7.8](N/A) - 2020-11-20
+### [0.8.0](https://github.com/TeamworkGuy2/JCollectionUtil/releases/tag/v0.8.0) - 2026-12-29
+#### Changed
+* Merged JCollectionExtensions into this library, see `twg2.collections.uniqueCollection` package. Inlined `IntListSorted`, keep it up-to-date with JPrimitiveCollection.
+
+
+--------
+### [0.7.8](https://github.com/TeamworkGuy2/JCollectionUtil/releases/tag/v0.7.8) - 2020-11-20
 #### Changed
 * Added `reset()` method to `BaseList.BaseListIterator`
 * Made `BaseList.BaseListIterator` and `BaseList.SubList` classes public
@@ -16,7 +22,7 @@ This project does its best to adhere to [Semantic Versioning](http://semver.org/
 
 
 --------
-### [0.7.7](https://github.com/TeamworkGuy2/JCollectionUtil/commit/9e770e7974bc4603b7f3a9f9de3acb2e6f2349d7) - 2019-12-10
+### [0.7.7](https://github.com/TeamworkGuy2/JCollectionUtil/releases/tag/v0.7.7) - 2019-12-10
 #### Changed
 * Added `new Bag(Class, int)` constructor which allows for a custom storage array type. The underlying storage array is of type `Object[]` by default.
 * `Bag.toArray(T[])` returns `T[]` instead of `Object[]`
@@ -24,7 +30,7 @@ This project does its best to adhere to [Semantic Versioning](http://semver.org/
 
 
 --------
-### [0.7.6](https://github.com/TeamworkGuy2/JCollectionUtil/commit/12326769c48b1ec465747b7d572b4fe44cb685f1) - 2019-03-27
+### [0.7.6](https://github.com/TeamworkGuy2/JCollectionUtil/releases/tag/v0.7.6) - 2019-03-27
 #### Added
 * `Bag.getRawArray()`
 * `SortedPairList(Comparator, int capacity)` capacity constructor
@@ -42,14 +48,14 @@ This project does its best to adhere to [Semantic Versioning](http://semver.org/
 
 
 --------
-### [0.7.5](https://github.com/TeamworkGuy2/JCollectionUtil/commit/fdab3b9592a058e7dd8a3c7c613c8ef67e30c3db) - 2018-09-23
+### [0.7.5](https://github.com/TeamworkGuy2/JCollectionUtil/releases/tag/v0.7.5) - 2018-09-23
 #### Added
 * `BaseList` implementation of `List` and `ListReadOnly`
 * `ArrayView` and `PairBag` changed to implement `ListReadOnly` interface instead of `RandomAccessCollection`
 
 
 --------
-### [0.7.4](https://github.com/TeamworkGuy2/JCollectionUtil/commit/775255b652bba3fd36e09a8fc03fd3bafa3edf5e) - 2018-09-22
+### [0.7.4](https://github.com/TeamworkGuy2/JCollectionUtil/releases/tag/v0.7.4) - 2018-09-22
 #### Changed
 * Upgrade to Java 10
 * Upgrade to JUnit 5
@@ -58,7 +64,7 @@ This project does its best to adhere to [Semantic Versioning](http://semver.org/
 
 
 --------
-### [0.7.3](https://github.com/TeamworkGuy2/JCollectionUtil/commit/04d3337137979b0e0d616616b49fda5ebe06e74c) - 2017-09-16
+### [0.7.3](https://github.com/TeamworkGuy2/JCollectionUtil/releases/tag/v0.7.3) - 2017-09-16
 #### Changed
 * Updated dependency jcollection-interfaces@0.2.0
   * addAll(Collection) -> addAll(Iterable)
@@ -67,7 +73,7 @@ This project does its best to adhere to [Semantic Versioning](http://semver.org/
 
 
 --------
-### [0.7.2](https://github.com/TeamworkGuy2/JCollectionUtil/commit/ed2f581256c072d4a3c7c452150c8bea7c80a366) - 2016-10-06
+### [0.7.2](https://github.com/TeamworkGuy2/JCollectionUtil/releases/tag/v0.7.2) - 2016-10-06
 #### Changed
 * Updated jarrays dependency and test-checks test library to latest version
 
@@ -76,13 +82,13 @@ This project does its best to adhere to [Semantic Versioning](http://semver.org/
 
 
 --------
-### [0.7.1](https://github.com/TeamworkGuy2/JCollectionUtil/commit/33d28c05058d968bc59a10ce4a548e1d7d1b8f20) - 2016-08-28
+### [0.7.1](https://github.com/TeamworkGuy2/JCollectionUtil/releases/tag/v0.7.1) - 2016-08-28
 #### Changed
 * Renamed remote git repository
 
 
 --------
-### [0.7.0](https://github.com/TeamworkGuy2/JCollectionUtil/commit/0c9f43f0a4722ca6f8776f047e91034a8c54c394) - 2016-08-21
+### [0.7.0](https://github.com/TeamworkGuy2/JCollectionUtil/releases/tag/v0.7.0) - 2016-08-21
 #### Removed
 * twg2.collections.builder (moved to new JCollectionBuilders project)
 * twg2.collections.tuple (moved to new JTuples project)

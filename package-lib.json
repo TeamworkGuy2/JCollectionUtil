@@ -1,7 +1,7 @@
 {
 	"version" : "0.7.8",
 	"name" : "jcollection-util",
-	"description" : "Java collection fillers for circular buffers, primitive collections, array-to-list views, bags (unordered lists), and array manipulation utilities",
+	"description" : "Java collections for circular buffers, primitive collections, array-to-list views, bags (unordered lists), unique ID generators, and array manipulation utilities",
 	"homepage" : "https://github.com/TeamworkGuy2/JCollectionUtil",
 	"license" : "MIT",
 	"main" : "./bin/jcollection_util.jar",
